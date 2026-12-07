@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Wren Hollow — a point and click adventure</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage">
+  <div id="scene-mount"></div>
+
+  <div id="hud">
+    <div id="objective">Relight the lighthouse before night falls.</div>
+    <div id="inventory" aria-label="Inventory">
+      <span id="inventory-label">Pack</span>
+      <div id="inventory-slots"></div>
+    </div>
+  </div>
+
+  <div id="dialogue-box" role="dialog" aria-live="polite">
+    <div id="dialogue-who"></div>
+    <div id="dialogue-text"></div>
+    <div id="dialogue-next">▸</div>
+  </div>
+
+  <div id="title" class="overlay">
+    <div class="panel">
+      <h1>The Last Light<br>of Wren Hollow</h1>
+      <p class="tagline">A point &amp; click adventure in one small cove, at dusk.</p>
+      <p class="howto">Click to walk. Click glowing things to use them.<br>
+      Talk to Old Maren by the well. Arrow keys walk, <b>E</b> uses what is near.</p>
+      <button id="begin-btn" type="button">Begin the evening</button>
+      <p class="credit">An original story, drawn and written for this game.</p>
+    </div>
+  </div>
+
+  <div id="ending" class="overlay">
+    <div class="panel">
+      <h1>The light is back.</h1>
+      <p class="tagline">The beam turns over Wren Hollow, and every window in the
+      cove answers it. Old Maren laughs all the way down the cliff path,
+      and Pip — keeper for one evening, at least — watches the ships
+      find their way home.</p>
+      <p class="stats">Finished in <b id="ending-time">0s</b> · <b id="ending-clicks">0</b> clicks</p>
+      <button id="again-btn" type="button">Play again</button>
+    </div>
+  </div>
+
+  <div id="tooltip" role="tooltip"></div>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
